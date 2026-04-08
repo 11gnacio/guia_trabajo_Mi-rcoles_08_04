@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="static/css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+</head>
+
+<body>
+    <main>
+        <form action="">
+            <h2>Formulario de prueba</h2>
+
+            <input type="text" placeholder="Escribe tu nombre" onfocus="resaltar(this)" onblur="normal(this)">
+        </form>
+
+        <form onsubmit="return validarFormulario(this)" class="hola">
+            <label>Correo electrónico:</label>
+            <input type="email" name="correo">
+            <button type="submit"><i class="bi bi-send"></i></button>
+        </form>
+
+        <form onsubmit="return validar(this)" class="buscar">
+
+            <label>Nombre:</label>
+            <input type="text" name="nombre" onclick="cambiarBorde(this)">
+
+            <label>Edad:</label>
+            <input type="number" name="edad" onclick="cambiarBorde(this)">
+
+            <button type="submit"><i class="bi bi-send"></i></button>
+
+        </form>
+
+        <p id="mensaje2"></p>
+    </main>
+    <script src="static/js/script.js"></script>
+</body>
+
+</html>
